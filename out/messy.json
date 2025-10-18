@@ -1,0 +1,23 @@
+{
+  "source": "src/sample_data/email_messy_amount_due.txt",
+  "document_type": "invoice",
+  "vendor": "CloudTool I",
+  "invoice_number": null,
+  "date": "2025-10-17",
+  "currency": "USD",
+  "subtotal": 0.0,
+  "tax": 0.0,
+  "total": 24.0,
+  "payment_method": "Card: **** 8877\nGra",
+  "line_items": [
+    {
+      "description": "CloudTool I",
+      "quantity": 1.0,
+      "unit_price": 24.0,
+      "amount": 24.0
+    }
+  ],
+  "category_guess": "Software",
+  "category_confidence": 0.6666666666666666,
+  "raw_excerpt": "Statement\nBilled by: CloudTool Inc.\nAmount Due USD 24.00\nDue Date: 07/02/25\nPlan: Starter monthly\nCard: **** 8877\nGrand total 24.00\n"
+}

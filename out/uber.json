@@ -1,0 +1,23 @@
+{
+  "source": "src/sample_data/email_uber.txt",
+  "document_type": "receipt",
+  "vendor": "Uber",
+  "invoice_number": null,
+  "date": "2025-10-17",
+  "currency": "CAD",
+  "subtotal": 0.0,
+  "tax": 0.0,
+  "total": 18.45,
+  "payment_method": "Payment method: Visa ••1234\nTotal: C$18.45\nTha",
+  "line_items": [
+    {
+      "description": "Uber",
+      "quantity": 1.0,
+      "unit_price": 18.45,
+      "amount": 18.45
+    }
+  ],
+  "category_guess": "Transportation",
+  "category_confidence": 1.0,
+  "raw_excerpt": "Your Friday trip with Uber\nReceipt\nDate: July 5, 2025 7:42 PM\nPickup: Downtown\nPayment method: Visa ••1234\nTotal: C$18.45\nThanks for riding with Uber\n"
+}

@@ -1,0 +1,2 @@
+date,vendor,document_type,category_guess,category_confidence,currency,total,tax,invoice_number,source
+2025-10-17,Uber,receipt,Transportation,1.0,CAD,18.45,0.0,,src/sample_data/email_uber.txt

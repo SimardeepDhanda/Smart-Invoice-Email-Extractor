@@ -1,0 +1,7 @@
+Statement
+Billed by: CloudTool Inc.
+Amount Due USD 24.00
+Due Date: 07/02/25
+Plan: Starter monthly
+Card: **** 8877
+Grand total 24.00

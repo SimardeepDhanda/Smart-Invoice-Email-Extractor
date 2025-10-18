@@ -1,0 +1,8 @@
+INVOICE
+From: Acme Supplies
+Invoice #: INV-1042
+Invoice Date: 2025-06-10
+Subtotal: $80.00
+Tax: $10.40
+Total: $90.40
+Thank you for your business.
